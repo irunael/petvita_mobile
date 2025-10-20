@@ -18,9 +18,19 @@ const useTheme = () => ({
     primary: '#7F57F1',
     cardBackground: '#FFF7F1',
     cardShadow: 'rgba(0, 0, 0, 0.05)',
-    navBackground: '#FEEEEE', // alterado de #FFFFFF para #FEEEEE
+    navBackground: '#FEEEEE',
   }
 });
+
+// Componente CategoryButton (movido para cima)
+const CategoryButton = ({ icon, label, styles, onPress }) => (
+  <TouchableOpacity style={styles.categoryButton} activeOpacity={0.6} onPress={onPress}>
+    <div style={styles.categoryIconContainer}>
+      <Image source={icon} style={label === 'Cuidados' ? styles.categoryIconCare : styles.categoryIcon} />
+    </div>
+    <p style={styles.categoryLabel}>{label}</p>
+  </TouchableOpacity>
+);
 
 const PrincipalScreen = () => {
   const { colors } = useTheme();
@@ -47,13 +57,13 @@ const PrincipalScreen = () => {
         </TouchableOpacity>
       </div>
 
-      {/* Seção de Categorias */}
+      {/* Seção de Categorias CORRIGIDA */}
       <section style={styles.categorySection}>
         <div style={styles.sectionHeader}>
           <h3 style={styles.sectionTitle}>Category</h3>
         </div>
         <div style={styles.categoryGrid}>
-          {/* Category buttons now navigate to different tabs */}
+          {/* ✅ CORRETO - 4 botões únicos sem duplicatas */}
           <CategoryButton
             icon={iconeHome}
             label="Home"
@@ -61,16 +71,16 @@ const PrincipalScreen = () => {
             onPress={() => navigation.navigate('Home')}
           />
           <CategoryButton
-            icon={iconeMao}
+            icon={iconePet}  // ✅ Ícone correto para "Cuidados"
             label="Cuidados"
             styles={styles}
-            onPress={() => navigation.navigate('AddPet')}
+            onPress={() => navigation.navigate('Chat')}  // ✅ Navegação simples
           />
           <CategoryButton
             icon={iconeVeterinario}
             label="Veterinário"
             styles={styles}
-            onPress={() => navigation.navigate('Veterinario')}
+            onPress={() => navigation.navigate('Agenda')}  // ✅ Navegação simples
           />
           <CategoryButton
             icon={iconePessoa}
@@ -89,7 +99,6 @@ const PrincipalScreen = () => {
         </div>
         {/* Conteúdo removido para deixar a seção em branco */}
       </section>
-
 
       {/* O rodapé será removido e a navegação será gerenciada pelo Tab.Navigator em App.jsx */}
     </div>
@@ -221,7 +230,7 @@ const getStyles = (colors) => ({
     margin: 0,
   },
   notificacoesSection: {
-      marginBottom: '32px',
+    marginBottom: '32px',
   },
   consultaCard: {
     backgroundColor: colors.cardBackground,
@@ -267,13 +276,3 @@ const getStyles = (colors) => ({
 });
 
 export default PrincipalScreen;
-
-  // Componente CategoryButton
-  const CategoryButton = ({ icon, label, styles, onPress }) => (
-    <TouchableOpacity style={styles.categoryButton} activeOpacity={0.6} onPress={onPress}>
-      <div style={styles.categoryIconContainer}>
-        <Image source={icon} style={label === 'Cuidados' ? styles.categoryIconCare : styles.categoryIcon} />
-      </div>
-      <p style={styles.categoryLabel}>{label}</p>
-    </TouchableOpacity>
-  );
