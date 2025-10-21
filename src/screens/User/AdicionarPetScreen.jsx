@@ -9,7 +9,7 @@ const AdicionarPetScreen = ({ navigation }) => {
     breed: '',
     species: '',
     details: '',
-    image: require('../assets/pet.png') // Imagem padrão
+    image: require('../../assets/pet.png') // Imagem padrão
   });
 
   const handleInputChange = (field, value) => {

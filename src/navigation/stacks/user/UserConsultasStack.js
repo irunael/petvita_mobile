@@ -1,7 +1,7 @@
 import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import UserConsultasScreen from '../../../screens/UserConsultasScreen';
-import DetalhesConsultaScreen from '../../../screens/DetalhesConsultaScreen';
+import DetalhesConsultaScreen from '../../../screens/Vet/DetalhesConsultaScreen';
 import { newHeaderOptions, slideTransition } from '../../config/theme';
 
 const Stack = createNativeStackNavigator();

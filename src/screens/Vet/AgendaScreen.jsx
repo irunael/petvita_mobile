@@ -1,8 +1,8 @@
 import React, { useState, useMemo } from 'react';
 import { View, Text, StyleSheet, useWindowDimensions } from 'react-native';
 import { Calendar, LocaleConfig } from 'react-native-calendars';
-import { useOrientation } from '../Utils/Responsive';
-import { Colors, CommonStyles } from '../Utils/Theme';
+import { useOrientation } from '../../Utils/Responsive';
+import { Colors, CommonStyles } from '../../Utils/Theme';
 
 LocaleConfig.locales['pt-br'] = {
   monthNames: [

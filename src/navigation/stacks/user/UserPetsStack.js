@@ -1,7 +1,7 @@
 import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import PetList from '../../../screens/PetList';
-import AdicionarPetScreen from '../../../screens/AdicionarPetScreen';
+import AdicionarPetScreen from '../../../screens/User/AdicionarPetScreen';
 import PetsScreen from '../../../screens/Petscreen';
 import { newHeaderOptions, slideTransition } from '../../config/theme';
 

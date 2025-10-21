@@ -22,7 +22,7 @@ const DetalhesConsultaScreen = ({ navigation, route }) => {
     sintomas: "Sintomas não informados",
     localizacao: "Localização não informada",
     implementos: [],
-    imageSource: require('../assets/cat1.png'),
+    imageSource: require('../../assets/cat1.png'),
     status: "Pendente" // Adicionado status padrão para testes
   };
   return (

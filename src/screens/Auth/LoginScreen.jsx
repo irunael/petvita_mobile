@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { View, Image, StyleSheet, Text, TextInput, TouchableOpacity } from 'react-native';
 import { useNavigation, useRoute } from '@react-navigation/native'; // Importe o hook de navegação
-import { Colors, CommonStyles } from '../Utils/Theme';
+import { Colors, CommonStyles } from '../../Utils/Theme';
 
 const LoginScreen = () => {
   const navigation = useNavigation(); // Obtenha o objeto de navegação
@@ -25,7 +25,7 @@ const LoginScreen = () => {
     <View style={styles.container}>
       {/* Imagem de fundo que ocupa a tela inteira */}
       <Image
-        source={require('../assets/Vector.png')}
+        source={require('../../assets/Vector.png')}
         style={styles.fullScreenImage}
         accessibilityLabel="Desenho de uma pessoa com um gato"
       />
@@ -55,7 +55,7 @@ const LoginScreen = () => {
         {/* Logo Pet Vita agora é uma imagem */}
         <View style={styles.logoContainer}>
           <Image
-            source={require('../assets/petvita2.png')} // Caminho da nova imagem
+            source={require('../../assets/petvita2.png')} // Caminho da nova imagem
             style={styles.logoImage}
             accessibilityLabel="Logo Pet Vita com desenhos de um cachorro e um gato"
           />

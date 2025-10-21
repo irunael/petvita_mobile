@@ -9,7 +9,7 @@ import {
   Alert,
 } from 'react-native';
 import DateTimePicker from '@react-native-community/datetimepicker';
-import { TimeOptionCard } from '../components/TimeOptionCard';
+import { TimeOptionCard } from '../../components/TimeOptionCard';
 import { Calendar, LocaleConfig } from 'react-native-calendars';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useNavigation } from '@react-navigation/native';

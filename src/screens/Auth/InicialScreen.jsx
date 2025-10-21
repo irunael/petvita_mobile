@@ -20,7 +20,7 @@ const InicialScreen = () => {
     <View style={styles.container}>
       {/* Imagem de fundo referenciada pela variável `gatogrande`. */}
       <Image
-        source={require('../assets/Vector.png')}
+        source={require('../../assets/Vector.png')}
         style={styles.backgroundImage}
         accessibilityLabel="Desenho de uma pessoa com um gato"
       />

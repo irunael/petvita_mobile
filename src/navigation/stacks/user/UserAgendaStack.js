@@ -1,7 +1,7 @@
 import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
-import AgendaScreen from '../../../screens/AgendaScreen';
-import AgendamentoScreen from '../../../screens/AgendamentoScreen';
+import AgendaScreen from '../../../screens/Vet/AgendaScreen';
+import AgendamentoScreen from '../../../screens/User/AgendamentoScreen';
 import ScheduleFormScreen from '../../../screens/ScheduleFormScreen';
 import SelectVetScreen from '../../../screens/SelectVetScreen';
 import ReviewScreen from '../../../screens/ReviewScreen';

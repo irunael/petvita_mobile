@@ -7,12 +7,12 @@ import {
   Poppins_700Bold,
 } from '@expo-google-fonts/poppins';
 import { Geologica_700Bold } from '@expo-google-fonts/geologica';
-import LoginScreen from './src/screens/LoginScreen';
-import CadastroScreen from './src/screens/CadastroScreen';
-import InicialScreen from './src/screens/InicialScreen';
+import LoginScreen from './src/screens/Auth/LoginScreen';
+import CadastroScreen from './src/screens/Auth/CadastroScreen';
+import InicialScreen from './src/screens/Auth/InicialScreen';
 import { ChatProvider } from './src/context/ChatContext';
 import { UserMainApp, VeterinarianMainApp } from './src/navigation/NavigationConsolidated';
-import PrincipalScreen from './src/screens/PrincipalScreen';
+import PrincipalScreen from './src/screens/Vet/Home';
 
 const RootStack = createNativeStackNavigator();
 

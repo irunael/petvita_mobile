@@ -7,13 +7,13 @@ import { LinearGradient } from 'expo-linear-gradient';
 
 // Telas
 import PetList from '../screens/PetList';
-import AgendamentoScreen from '../screens/AgendamentoScreen.jsx';
+import AgendamentoScreen from '../screens/User/AgendamentoScreen.jsx';
 import PetsScreen from '../screens/Petscreen';
 import ConfigurationScreen from '../screens/ConfigurationScreen';
 import ConsultasScreen from '../screens/VeterinarioScreen';
 import DetalhesConsultaSharedScreen from '../screens/DetalhesConsultaSharedScreen';
-import AdicionarPetScreen from '../screens/AdicionarPetScreen';
-import PrincipalScreen from '../screens/PrincipalScreen';
+import AdicionarPetScreen from '../screens/User/AdicionarPetScreen';
+import PrincipalScreen from '../screens/Vet/Home';
 import UserConsultasScreen from '../screens/UserConsultasScreen';
 import ChatScreen from '../screens/ChatScreen';
 import ScheduleFormScreen from '../screens/ScheduleFormScreen';
@@ -22,17 +22,17 @@ import ReviewScreen from '../screens/ReviewScreen';
 import SuccessScreen from '../screens/SuccessScreen';
 import ChatsListScreen from '../screens/ChatsListScreen';
 import SecurityScreen from '../screens/SecurityScreen';
-import AgendaScreen from '../screens/AgendaScreen';
-import DetalhesConsultaScreen from '../screens/DetalhesConsultaScreen';
+import AgendaScreen from '../screens/Vet/AgendaScreen';
+import DetalhesConsultaScreen from '../screens/Vet/DetalhesConsultaScreen';
 
 // Ícones personalizados
 import iconeHome from '../assets/icone.png';
 import iconePet from '../assets/pet.png';
-import iconeMao from '../assets/Chat.png.png';
+import iconeMao from '../assets/Chat.png';
 import iconePessoa from '../assets/pessoa.png';
 import iconeVeterinario from '../assets/veterinario.png';
-import iconeAgenda from '../assets/Calendario.png.png';
-import iconeChat from '../assets/Chat.png.png';
+import iconeAgenda from '../assets/Calendario.png';
+import iconeChat from '../assets/Chat.png';
 import icone from '../assets/icone.png';
 
 // Definições de tipos usando JSDoc

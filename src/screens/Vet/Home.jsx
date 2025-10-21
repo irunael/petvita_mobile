@@ -3,11 +3,11 @@ import { Image, TouchableOpacity } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 
 // Ícones personalizados
-import iconeHome from '../assets/icone.png';
-import iconeMao from '../assets/Chat.png.png';
-import iconePet from '../assets/pet.png';
-import iconePessoa from '../assets/pessoa.png';
-import iconeVeterinario from '../assets/veterinario.png';
+import iconeConsul from '../../assets/veterinario.png';
+import iconeChat from '../../assets/Chat.png';
+import iconePata from '../../assets/pet.png';
+import iconePessoa from '../../assets/pessoa.png';
+import iconeCalendario from '../../assets/Calendario.png';
 
 // Simulação do hook useTheme para o código ser executável
 const useTheme = () => ({
@@ -53,7 +53,7 @@ const PrincipalScreen = () => {
         </div>
         {/* Placeholder para a imagem do card */}
         <TouchableOpacity activeOpacity={0.6} onPress={() => console.log('DogCat clicked')}>
-          <Image source={require('../assets/DogCat.png')} style={styles.promoImage} />
+          <Image source={require('../../assets/DogCat.png')} style={styles.promoImage} />
         </TouchableOpacity>
       </div>
 
@@ -65,22 +65,22 @@ const PrincipalScreen = () => {
         <div style={styles.categoryGrid}>
           {/* ✅ CORRETO - 4 botões únicos sem duplicatas */}
           <CategoryButton
-            icon={iconeHome}
-            label="Home"
+            icon={iconeCalendario}
+            label="Calendário"
             styles={styles}
-            onPress={() => navigation.navigate('Home')}
+            onPress={() => navigation.navigate('Agenda')}
           />
           <CategoryButton
-            icon={iconePet}  // ✅ Ícone correto para "Cuidados"
-            label="Cuidados"
+            icon={iconeConsul}  // ✅ Ícone correto para "Cuidados"
+            label="Consultas"
+            styles={styles}
+            onPress={() => navigation.navigate('Home')}  // ✅ Navegação simples
+          />
+          <CategoryButton
+            icon={iconeChat}
+            label="Chat"
             styles={styles}
             onPress={() => navigation.navigate('Chat')}  // ✅ Navegação simples
-          />
-          <CategoryButton
-            icon={iconeVeterinario}
-            label="Veterinário"
-            styles={styles}
-            onPress={() => navigation.navigate('Agenda')}  // ✅ Navegação simples
           />
           <CategoryButton
             icon={iconePessoa}

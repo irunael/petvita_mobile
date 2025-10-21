@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { View, Image, StyleSheet, Text, TextInput, TouchableOpacity } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
-import { Colors, CommonStyles } from '../Utils/Theme';
+import { Colors, CommonStyles } from '../../Utils/Theme';
 
 const CadastroScreen = () => {
   const navigation = useNavigation(); // Obtenha o objeto de navegação
@@ -43,7 +43,7 @@ const CadastroScreen = () => {
   return (
     <View style={styles.container}>
       <Image
-        source={require('../assets/Vector.png')}
+        source={require('../../assets/Vector.png')}
         style={styles.fullScreenImage}
         accessibilityLabel="Desenho de uma pessoa com um gato"
       />
@@ -51,7 +51,7 @@ const CadastroScreen = () => {
       <View style={styles.loginContainer}>
         <View style={styles.logoContainer}>
           <Image
-            source={require('../assets/petvita2.png')}
+            source={require('../../assets/petvita2.png')}
             style={styles.logoImage}
             accessibilityLabel="Logo Pet Vita com desenhos de um cachorro e um gato"
           />
